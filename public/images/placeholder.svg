@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="이미지를 불러올 수 없음">
+  <rect width="800" height="450" fill="#e5e7eb" />
+  <g stroke="#9ca3af" stroke-width="10" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="220" y="140" width="360" height="240" rx="12" />
+    <circle cx="300" cy="210" r="24" />
+    <path d="M220 340 L340 250 L420 310 L500 230 L580 340" />
+  </g>
+</svg>
